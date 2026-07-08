@@ -1,7 +1,7 @@
 {
   "name": "AutoQueueBuild",
   "version_number": "1.1.1",
-  "website_url": "",
+  "website_url": "https://github.com/Living-Instinkt/DSP-AutoQueueBuild",
   "description": "Click a building you can't afford in the build bar and it auto-queues the full craft tree into the replicator.",
   "dependencies": [
     "xiaoye97-BepInEx-5.4.17"
