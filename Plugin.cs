@@ -18,7 +18,7 @@ namespace AutoQueueBuild
     {
         public const string Guid = "com.livinginstinkt.dsp.autoqueuebuild";
         public const string Name = "AutoQueueBuild";
-        public const string Version = "1.1.1";
+        public const string Version = "1.1.2";
 
         internal static ManualLogSource Log;
 
